@@ -1,0 +1,9 @@
+{
+  "placement_accuracy": 1.0,
+  "neighbor_accuracy": 1.0,
+  "correct_placements": 9,
+  "total_pieces": 9,
+  "correct_adjacencies": 12,
+  "total_adjacencies": 12,
+  "is_perfect": true
+}
